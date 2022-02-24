@@ -1,8 +1,8 @@
 <ul>
-  <li>Top level page
+  <li><a href='https://github.com/gvalmont/referentiels/wiki'>Menu principal</a></li>
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li><a href='https://github.com/gvalmont/referentiels/wiki/pages'>Pages</a></li>
+      <li><a href='https://github.com/gvalmont/referentiels/wiki/trucs'>trucs</a></li>
     </ul>
-</li>
+  </li>
 </ul>
